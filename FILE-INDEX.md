@@ -1,6 +1,6 @@
 # FILE-INDEX — baideji521/ddd 全部文件（GitHub 地址版）
 
-共 448 个文件。先读 background-20261223.md，再按需抓下面 raw 地址看源码。
+共 458 个文件。先读 background-20261223.md，再按需抓下面 raw 地址看源码。
 
 ## (root)
 
@@ -207,7 +207,6 @@
 
 - `signin-center/README.md` | https://github.com/baideji521/ddd/blob/main/signin-center/README.md | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/README.md
 - `signin-center/main.pyw` | https://github.com/baideji521/ddd/blob/main/signin-center/main.pyw | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/main.pyw
-- `signin-center/体检报告-2026-12-12.md` | https://github.com/baideji521/ddd/blob/main/signin-center/%E4%BD%93%E6%A3%80%E6%8A%A5%E5%91%8A-2026-12-12.md | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/%E4%BD%93%E6%A3%80%E6%8A%A5%E5%91%8A-2026-12-12.md
 - `signin-center/修复审计报告-2026-12-18.md` | https://github.com/baideji521/ddd/blob/main/signin-center/%E4%BF%AE%E5%A4%8D%E5%AE%A1%E8%AE%A1%E6%8A%A5%E5%91%8A-2026-12-18.md | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/%E4%BF%AE%E5%A4%8D%E5%AE%A1%E8%AE%A1%E6%8A%A5%E5%91%8A-2026-12-18.md
 - `signin-center/网页AI窗口.pyw` | https://github.com/baideji521/ddd/blob/main/signin-center/%E7%BD%91%E9%A1%B5AI%E7%AA%97%E5%8F%A3.pyw | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/%E7%BD%91%E9%A1%B5AI%E7%AA%97%E5%8F%A3.pyw
 - `signin-center/网页AI说明书_签到中心任务单.md` | https://github.com/baideji521/ddd/blob/main/signin-center/%E7%BD%91%E9%A1%B5AI%E8%AF%B4%E6%98%8E%E4%B9%A6_%E7%AD%BE%E5%88%B0%E4%B8%AD%E5%BF%83%E4%BB%BB%E5%8A%A1%E5%8D%95.md | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/%E7%BD%91%E9%A1%B5AI%E8%AF%B4%E6%98%8E%E4%B9%A6_%E7%AD%BE%E5%88%B0%E4%B8%AD%E5%BF%83%E4%BB%BB%E5%8A%A1%E5%8D%95.md
@@ -238,6 +237,7 @@
 
 ## signin-center/apps/muse
 
+- `signin-center/apps/muse/_start.ps1` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/muse/_start.ps1 | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/muse/_start.ps1
 - `signin-center/apps/muse/muse_switch.py` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/muse/muse_switch.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/muse/muse_switch.py
 - `signin-center/apps/muse/muse_widget.py` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/muse/muse_widget.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/muse/muse_widget.py
 - `signin-center/apps/muse/package.json` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/muse/package.json | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/muse/package.json
@@ -279,6 +279,7 @@
 
 - `signin-center/apps/trae/_internal/capture_plugin.py` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/trae/_internal/capture_plugin.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/trae/_internal/capture_plugin.py
 - `signin-center/apps/trae/_internal/export_models.py` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/trae/_internal/export_models.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/trae/_internal/export_models.py
+- `signin-center/apps/trae/_internal/install-windows.ps1` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/trae/_internal/install-windows.ps1 | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/trae/_internal/install-windows.ps1
 - `signin-center/apps/trae/_internal/install_opencode.py` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/trae/_internal/install_opencode.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/trae/_internal/install_opencode.py
 - `signin-center/apps/trae/_internal/trae_accounts.py` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/trae/_internal/trae_accounts.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/trae/_internal/trae_accounts.py
 - `signin-center/apps/trae/_internal/trae_agent_client.py` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/trae/_internal/trae_agent_client.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/trae/_internal/trae_agent_client.py
@@ -344,6 +345,7 @@
 ## signin-center/apps/work
 
 - `signin-center/apps/work/_probe5.py` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/work/_probe5.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/work/_probe5.py
+- `signin-center/apps/work/net-diag.ps1` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/work/net-diag.ps1 | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/work/net-diag.ps1
 - `signin-center/apps/work/widget_multi.py` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/work/widget_multi.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/work/widget_multi.py
 - `signin-center/apps/work/widget_qt2.py` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/work/widget_qt2.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/work/widget_qt2.py
 - `signin-center/apps/work/使用说明.md` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/work/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/work/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E.md
@@ -351,6 +353,7 @@
 ## signin-center/apps/work/_internal
 
 - `signin-center/apps/work/_internal/balance.py` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/work/_internal/balance.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/work/_internal/balance.py
+- `signin-center/apps/work/_internal/install-windows.ps1` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/work/_internal/install-windows.ps1 | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/work/_internal/install-windows.ps1
 - `signin-center/apps/work/_internal/signin.py` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/work/_internal/signin.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/work/_internal/signin.py
 - `signin-center/apps/work/_internal/switch.py` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/work/_internal/switch.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/work/_internal/switch.py
 - `signin-center/apps/work/_internal/tasks.py` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/work/_internal/tasks.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/work/_internal/tasks.py
@@ -386,6 +389,8 @@
 - `signin-center/apps/work/orch/_wb_ui_picker.py` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/work/orch/_wb_ui_picker.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/work/orch/_wb_ui_picker.py
 - `signin-center/apps/work/orch/dispatch6.py` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/work/orch/dispatch6.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/work/orch/dispatch6.py
 - `signin-center/apps/work/orch/gen_wb_models.py` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/work/orch/gen_wb_models.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/work/orch/gen_wb_models.py
+- `signin-center/apps/work/orch/open-dsh.ps1` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/work/orch/open-dsh.ps1 | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/work/orch/open-dsh.ps1
+- `signin-center/apps/work/orch/open-opencode.ps1` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/work/orch/open-opencode.ps1 | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/work/orch/open-opencode.ps1
 - `signin-center/apps/work/orch/relay.py` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/work/orch/relay.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/work/orch/relay.py
 - `signin-center/apps/work/orch/sync_accounts.py` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/work/orch/sync_accounts.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/work/orch/sync_accounts.py
 - `signin-center/apps/work/orch/sync_models.py` | https://github.com/baideji521/ddd/blob/main/signin-center/apps/work/orch/sync_models.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/apps/work/orch/sync_models.py
@@ -420,6 +425,7 @@
 - `signin-center/hub/cherry_sync.py` | https://github.com/baideji521/ddd/blob/main/signin-center/hub/cherry_sync.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/hub/cherry_sync.py
 - `signin-center/hub/cherry_sync_all.py` | https://github.com/baideji521/ddd/blob/main/signin-center/hub/cherry_sync_all.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/hub/cherry_sync_all.py
 - `signin-center/hub/daily.py` | https://github.com/baideji521/ddd/blob/main/signin-center/hub/daily.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/hub/daily.py
+- `signin-center/hub/desktop_uia.ps1` | https://github.com/baideji521/ddd/blob/main/signin-center/hub/desktop_uia.ps1 | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/hub/desktop_uia.ps1
 - `signin-center/hub/geom.py` | https://github.com/baideji521/ddd/blob/main/signin-center/hub/geom.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/hub/geom.py
 - `signin-center/hub/jianying_mcp.mjs` | https://github.com/baideji521/ddd/blob/main/signin-center/hub/jianying_mcp.mjs | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/hub/jianying_mcp.mjs
 - `signin-center/hub/manual.py` | https://github.com/baideji521/ddd/blob/main/signin-center/hub/manual.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/hub/manual.py
@@ -436,6 +442,7 @@
 
 ## signin-center/hub/muse-relay
 
+- `signin-center/hub/muse-relay/ensure_firewall.ps1` | https://github.com/baideji521/ddd/blob/main/signin-center/hub/muse-relay/ensure_firewall.ps1 | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/hub/muse-relay/ensure_firewall.ps1
 - `signin-center/hub/muse-relay/patch_bare.py` | https://github.com/baideji521/ddd/blob/main/signin-center/hub/muse-relay/patch_bare.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/hub/muse-relay/patch_bare.py
 - `signin-center/hub/muse-relay/patch_nginx.py` | https://github.com/baideji521/ddd/blob/main/signin-center/hub/muse-relay/patch_nginx.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/hub/muse-relay/patch_nginx.py
 - `signin-center/hub/muse-relay/pc_bridge.mjs` | https://github.com/baideji521/ddd/blob/main/signin-center/hub/muse-relay/pc_bridge.mjs | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/hub/muse-relay/pc_bridge.mjs
@@ -446,6 +453,9 @@
 
 ## signin-center/local-agent
 
+- `signin-center/local-agent/_a08_autoresume2.ps1` | https://github.com/baideji521/ddd/blob/main/signin-center/local-agent/_a08_autoresume2.ps1 | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/local-agent/_a08_autoresume2.ps1
+- `signin-center/local-agent/_a08_autoresume_restart.ps1` | https://github.com/baideji521/ddd/blob/main/signin-center/local-agent/_a08_autoresume_restart.ps1 | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/local-agent/_a08_autoresume_restart.ps1
+- `signin-center/local-agent/_a08_restart_8488.ps1` | https://github.com/baideji521/ddd/blob/main/signin-center/local-agent/_a08_restart_8488.ps1 | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/local-agent/_a08_restart_8488.ps1
 - `signin-center/local-agent/config.json` | https://github.com/baideji521/ddd/blob/main/signin-center/local-agent/config.json | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/local-agent/config.json
 - `signin-center/local-agent/patch_three.py` | https://github.com/baideji521/ddd/blob/main/signin-center/local-agent/patch_three.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/local-agent/patch_three.py
 - `signin-center/local-agent/pull_jz_local.py` | https://github.com/baideji521/ddd/blob/main/signin-center/local-agent/pull_jz_local.py | https://raw.githubusercontent.com/baideji521/ddd/main/signin-center/local-agent/pull_jz_local.py
