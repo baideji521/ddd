@@ -600,3 +600,9 @@
 - `key-files/abh-background.js` | https://github.com/baideji521/ddd/blob/main/key-files/abh-background.js | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/abh-background.js
 - `key-files/abh-bridge-client.js` | https://github.com/baideji521/ddd/blob/main/key-files/abh-bridge-client.js | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/abh-bridge-client.js
 - `key-files/abh-tz-la.js` | https://github.com/baideji521/ddd/blob/main/key-files/abh-tz-la.js | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/abh-tz-la.js
+- `key-files/bitbrowser.mjs` | https://github.com/baideji521/ddd/blob/main/key-files/bitbrowser.mjs | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/bitbrowser.mjs
+- `key-files/jianying-mcp.mjs` | https://github.com/baideji521/ddd/blob/main/key-files/jianying-mcp.mjs | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/jianying-mcp.mjs
+- `key-files/muse-daemon.mjs` | https://github.com/baideji521/ddd/blob/main/key-files/muse-daemon.mjs | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/muse-daemon.mjs
+- `key-files/trae-agent-client.py` | https://github.com/baideji521/ddd/blob/main/key-files/trae-agent-client.py | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/trae-agent-client.py
+- `key-files/trae-agent-stream.py` | https://github.com/baideji521/ddd/blob/main/key-files/trae-agent-stream.py | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/trae-agent-stream.py
+- `key-files/winmcp-client.py` | https://github.com/baideji521/ddd/blob/main/key-files/winmcp-client.py | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/winmcp-client.py
