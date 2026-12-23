@@ -1,11 +1,13 @@
 # FILE-INDEX — baideji521/ddd 全部文件（GitHub 地址版）
 
-共 458 个文件。先读 background-20261223.md，再按需抓下面 raw 地址看源码。
+共 459 个文件。先读 background-20261223.md，再按需抓下面 raw 地址看源码。
 
 ## (root)
 
 - `FILE-INDEX.md` | https://github.com/baideji521/ddd/blob/main/FILE-INDEX.md | https://raw.githubusercontent.com/baideji521/ddd/main/FILE-INDEX.md
 - `background-20261223.md` | https://github.com/baideji521/ddd/blob/main/background-20261223.md | https://raw.githubusercontent.com/baideji521/ddd/main/background-20261223.md
+
+- `QUESTIONS-20261223.md` | https://github.com/baideji521/ddd/blob/main/QUESTIONS-20261223.md | https://raw.githubusercontent.com/baideji521/ddd/main/QUESTIONS-20261223.md
 
 ## ai-browser-helper
 
