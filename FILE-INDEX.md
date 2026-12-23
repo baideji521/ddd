@@ -606,3 +606,8 @@
 - `key-files/trae-agent-client.py` | https://github.com/baideji521/ddd/blob/main/key-files/trae-agent-client.py | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/trae-agent-client.py
 - `key-files/trae-agent-stream.py` | https://github.com/baideji521/ddd/blob/main/key-files/trae-agent-stream.py | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/trae-agent-stream.py
 - `key-files/winmcp-client.py` | https://github.com/baideji521/ddd/blob/main/key-files/winmcp-client.py | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/winmcp-client.py
+- `key-files/abh-mcp-index.js` | https://github.com/baideji521/ddd/blob/main/key-files/abh-mcp-index.js | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/abh-mcp-index.js
+- `key-files/trae-device.py` | https://github.com/baideji521/ddd/blob/main/key-files/trae-device.py | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/trae-device.py
+- `key-files/trae-relay-part1.py` | https://github.com/baideji521/ddd/blob/main/key-files/trae-relay-part1.py | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/trae-relay-part1.py
+- `key-files/trae-relay-part2.py` | https://github.com/baideji521/ddd/blob/main/key-files/trae-relay-part2.py | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/trae-relay-part2.py
+- `key-files/trae-relay-part3.py` | https://github.com/baideji521/ddd/blob/main/key-files/trae-relay-part3.py | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/trae-relay-part3.py
