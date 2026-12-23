@@ -1,0 +1,232 @@
+{
+  "version": 1,
+  "assistants": [
+    {
+      "id": "a01",
+      "name": "1 号",
+      "cherry_agent": "1 号",
+      "agent_id": "<REDACTED>",
+      "model": "workbuddy_pool::轮询模型_hy4flash-free",
+      "provider": "workbuddy_pool",
+      "workdir": "D:\\签到中心",
+      "capabilities": [
+        "code",
+        "shell",
+        "file",
+        "debug",
+        "research",
+        "browser"
+      ],
+      "tools": [
+        "signin-hub-mcp-relay",
+        "ai-browser-helper"
+      ],
+      "cost_tier": 1,
+      "enabled": true,
+      "status": "idle",
+      "last_seen": "2026-12-22T06:15:17.737Z",
+      "probe": {
+        "passed": [
+          "shell_echo",
+          "file_write",
+          "json_receipt",
+          "wait_silent"
+        ],
+        "failed": [],
+        "at": "2026-12-20T07:00:23.074Z"
+      }
+    },
+    {
+      "id": "a02",
+      "name": "2号",
+      "cherry_agent": "2号",
+      "agent_id": "<REDACTED>",
+      "model": "qw_qw0020::flash",
+      "provider": "qw_qw0020",
+      "workdir": "D:\\签到中心",
+      "capabilities": [
+        "code",
+        "shell",
+        "file",
+        "debug",
+        "research",
+        "browser"
+      ],
+      "tools": [
+        "signin-hub-mcp-relay",
+        "ai-browser-helper"
+      ],
+      "cost_tier": 1,
+      "enabled": true,
+      "status": "idle",
+      "last_seen": "2026-12-22T03:44:17.808Z",
+      "probe": {
+        "passed": [
+          "shell_echo",
+          "file_write",
+          "json_receipt",
+          "wait_silent"
+        ],
+        "failed": [],
+        "at": "2026-12-20T07:00:24.696Z"
+      }
+    },
+    {
+      "id": "a03",
+      "name": "3号",
+      "cherry_agent": "3号",
+      "agent_id": "<REDACTED>",
+      "model": "qw_qw5779::flash",
+      "provider": "qw_qw5779",
+      "workdir": "D:\\签到中心",
+      "capabilities": [
+        "shell",
+        "debug",
+        "research",
+        "code",
+        "file",
+        "browser"
+      ],
+      "tools": [
+        "signin-hub-mcp-relay",
+        "ai-browser-helper"
+      ],
+      "cost_tier": 3,
+      "enabled": true,
+      "status": "idle",
+      "last_seen": "2026-12-22T03:44:24.051Z",
+      "probe": {
+        "passed": [
+          "shell_echo",
+          "file_write",
+          "json_receipt",
+          "wait_silent"
+        ],
+        "failed": [],
+        "at": "2026-12-20T07:00:26.307Z"
+      }
+    },
+    {
+      "id": "a04",
+      "name": "4号",
+      "cherry_agent": "4号",
+      "agent_id": "<REDACTED>",
+      "model": "qw_qw6309::flash",
+      "provider": "qw_qw6309",
+      "workdir": "D:\\签到中心",
+      "capabilities": [
+        "research",
+        "chat",
+        "code",
+        "shell",
+        "file",
+        "debug",
+        "browser"
+      ],
+      "tools": [
+        "signin-hub-mcp-relay",
+        "ai-browser-helper"
+      ],
+      "cost_tier": 2,
+      "enabled": true,
+      "status": "idle",
+      "last_seen": "2026-12-22T03:44:33.349Z",
+      "probe": {
+        "passed": [
+          "shell_echo",
+          "file_write",
+          "json_receipt",
+          "wait_silent"
+        ],
+        "failed": [],
+        "at": "2026-12-20T07:00:27.901Z"
+      }
+    },
+    {
+      "id": "a05",
+      "name": "5号",
+      "cherry_agent": "机械臂",
+      "agent_id": "<REDACTED>",
+      "model": "workbuddy_pool::轮询模型_hy4flash-free",
+      "provider": "workbuddy_pool",
+      "workdir": "D:\\签到中心",
+      "capabilities": [
+        "shell",
+        "file",
+        "desktop",
+        "debug"
+      ],
+      "tools": [
+        "signin-hub-mcp-relay"
+      ],
+      "cost_tier": 1,
+      "enabled": true,
+      "status": "idle",
+      "last_seen": null,
+      "probe": {
+        "passed": [
+          "shell_echo",
+          "file_write",
+          "json_receipt",
+          "wait_silent"
+        ],
+        "failed": [],
+        "at": "2026-12-20T07:00:29.496Z"
+      }
+    },
+    {
+      "id": "a06",
+      "name": "6号",
+      "cherry_agent": "剪辑",
+      "agent_id": "<REDACTED>",
+      "model": "wb8310::deepseek-v4-pro",
+      "provider": "wb8310",
+      "workdir": "D:\\签到中心",
+      "capabilities": [
+        "video",
+        "image",
+        "file"
+      ],
+      "tools": [
+        "signin-hub-mcp-relay"
+      ],
+      "cost_tier": 3,
+      "enabled": true,
+      "status": "idle",
+      "last_seen": null,
+      "probe": {
+        "passed": [
+          "shell_echo",
+          "file_write",
+          "json_receipt",
+          "wait_silent"
+        ],
+        "failed": [],
+        "at": "2026-12-20T07:00:31.099Z"
+      }
+    },
+    {
+      "id": "a09",
+      "name": "九号",
+      "cherry_agent": "九号",
+      "agent_id": "<REDACTED>",
+      "enabled": true,
+      "provider": "workbuddy_pool",
+      "model": "workbuddy_pool::轮询模型_hy4flash-free",
+      "capabilities": [
+        "code",
+        "shell",
+        "file",
+        "debug",
+        "research",
+        "browser"
+      ],
+      "tools": [
+        "signin-hub-mcp-relay",
+        "ai-browser-helper"
+      ],
+      "status": "idle",
+      "last_seen": "2026-12-22T03:27:01.589Z"
+    }
+  ]
+}

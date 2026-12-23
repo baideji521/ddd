@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI好帮手浏览器</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="head">
+      <img class="logo" src="../icons/icon-48.png" alt="" />
+      <div class="brand">
+        <h1>AI好帮手浏览器</h1>
+        <div class="status"><span class="dot" id="dot"></span><span id="statusText">等待连接…</span></div>
+      </div>
+    </header>
+
+    <section class="field tz-field">
+      <label class="tz-row" for="tzLangEnabled">
+        <span>强制时区语言 <b id="tzLangBadge">US 已开启</b></span>
+        <input id="tzLangEnabled" type="checkbox" checked />
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+      <label for="tzSelect">时区（语言 en-US）</label>
+      <select id="tzSelect">
+          <option value="America/Los_Angeles" selected>美国洛杉矶 America/Los_Angeles</option>
+          <option value="America/New_York">美国纽约 America/New_York</option>
+          <option value="America/Chicago">美国芝加哥 America/Chicago</option>
+          <option value="America/Denver">美国丹佛 America/Denver</option>
+          <option value="America/Phoenix">美国凤凰城 America/Phoenix</option>
+          <option value="Pacific/Honolulu">美国夏威夷 Pacific/Honolulu</option>
+          <option value="Asia/Shanghai">中国上海 Asia/Shanghai</option>
+          <option value="Asia/Tokyo">日本东京 Asia/Tokyo</option>
+          <option value="Europe/London">英国伦敦 Europe/London</option>
+          <option value="Europe/Paris">法国巴黎 Europe/Paris</option>
+          <option value="UTC">UTC UTC</option>
+      </select>
+      <p class="hint" id="tzLangHint">已开启：America/Los_Angeles · en-US，刷新页面生效。</p>
+    </section>
+
+    <section class="field">
+      <label for="browserName">本浏览器名字</label>
+      <input id="browserName" type="text" maxlength="24" placeholder="例如：Chrome主号" />
+    </section>
+
+    <section class="field">
+      <label for="port">本浏览器端口</label>
+      <input id="port" type="number" min="17601" max="17610" step="1" value="17601" />
+      <p class="hint" id="portHint">默认 17601；多个浏览器各占一个端口。</p>
+    </section>
+
+    <section class="field">
+      <label>AI 正在操作的标签页</label>
+      <div class="tab-info" id="tabInfo">暂无</div>
+      <button id="pause" type="button" class="danger" disabled>暂停操控</button>
+    </section>
+
+    <section class="field">
+      <label>多浏览器这样分</label>
+      <div id="browserList" class="browser-list"><div class="browser-empty">还没有浏览器连上小桥</div></div>
+    </section>
+
+    <footer>
+      <span id="version">v2.0.0</span>
+      <span id="lastAction">等待 AI 的第一个动作</span>
+    </footer>
+
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>

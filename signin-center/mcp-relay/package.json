@@ -1,0 +1,16 @@
+{
+  "name": "signin-hub-mcp-relay",
+  "version": "2.3.1",
+  "private": true,
+  "type": "module",
+  "description": "stdio MCP 签到中继（内存长连接版）：wait_task 经内存broker长连接推送接单（ack/complete带证据），need=browser用AI好帮手控浏览器；含资源（等待铁律/接单流程/好帮手技能/任务单格式/工具全表）与提示（等任务/接任务执行/回报完成/派任务）。文件只作持久镜像，不轮询inbox。",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node selfcheck.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "muse-ai-api",
+  "version": "0.1.0",
+  "description": "OpenAI + Anthropic compatible proxy backed by muse.ai (Hatch) over Noise XX",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "start": "tsx index.ts",
+    "dev": "tsx watch index.ts",
+    "bootstrap": "tsx src/cli/bootstrap.ts",
+    "login": "tsx scripts/login.ts",
+    "inspect:attestation": "tsx src/cli/inspect-attestation.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "test": "node --test --import tsx tests/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "author": "Manish <<email>>",
+  "dependencies": {
+    "@hono/node-server": "^1.13.8",
+    "@noble/ciphers": "^1.2.1",
+    "@noble/curves": "^1.8.1",
+    "@noble/hashes": "^1.7.1",
+    "cycletls": "^1.0.27",
+    "form-data": "^4.0.6",
+    "hono": "^4.7.11",
+    "js-tiktoken": "^1.0.21",
+    "pino": "^9.6.0",
+    "protobufjs": "^7.4.0",
+    "zod": "^3.24.2",
+    "tsx": "^4.19.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "playwright": "^1.49.0",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,45 @@
+{
+ "work_root": "D:\\模型",
+ "agents": {
+  "a01": {
+   "name": "1号",
+   "model": "workbuddy_pool::轮询模型_hy4flash-free",
+   "role": "通用执行"
+  },
+  "a02": {
+   "name": "2号",
+   "model": "qw_qw0020::flash",
+   "role": "通用执行"
+  },
+  "a03": {
+   "name": "3号",
+   "model": "qw_qw5779::flash",
+   "role": "通用执行"
+  },
+  "a04": {
+   "name": "4号",
+   "model": "qw_qw6309::flash",
+   "role": "通用执行"
+  },
+  "a05": {
+   "name": "5号",
+   "model": "trae<acct>::deepseek-v4.1-flash",
+   "role": "通用执行"
+  },
+  "a06": {
+   "name": "6号",
+   "model": "trae<acct>::deepseek-v4.1-flash",
+   "role": "通用执行"
+  },
+  "a07": {
+   "name": "7号",
+   "model": "trae<acct>::deepseek-v4.1-flash",
+   "role": "通用执行"
+  },
+  "a08": {
+   "name": "8号",
+   "model": "workbuddy_pool::轮询模型_deepseek-v4.1-flash",
+   "role": "通用执行"
+  }
+ }
+}

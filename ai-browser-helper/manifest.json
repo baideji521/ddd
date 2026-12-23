@@ -1,0 +1,65 @@
+{
+  "action": {
+    "default_icon": {
+      "128": "icons/icon-128.png",
+      "16": "icons/icon-16.png",
+      "24": "icons/icon-24.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png"
+    },
+    "default_popup": "popup/popup.html",
+    "default_title": "AI好帮手 · 美国时区 America/Los_Angeles · en-US"
+  },
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "description": "AI好帮手：强制时区语言 America/Los_Angeles · en-US（popup可勾选/下拉改时区）；让 AI 通过 MCP 操控真实浏览器。",
+  "host_permissions": [
+    "http://127.0.0.1/*",
+    "*://gemini.google.com/*",
+    "*://chat.deepseek.com/*",
+    "*://chatgpt.com/*",
+    "*://chat.openai.com/*",
+    "<all_urls>"
+  ],
+  "icons": {
+    "128": "icons/icon-128.png",
+    "16": "icons/icon-16.png",
+    "24": "icons/icon-24.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png"
+  },
+  "manifest_version": 3,
+  "minimum_chrome_version": "118",
+  "name": "AI好帮手浏览器",
+  "permissions": [
+    "debugger",
+    "tabs",
+    "storage",
+    "downloads",
+    "alarms",
+    "offscreen",
+    "contextMenus",
+    "declarativeNetRequestWithHostAccess",
+    "scripting"
+  ],
+  "version": "2.3.1",
+  "commands": {
+    "toggle-pause": {
+      "suggested_key": {
+        "default": "Alt+Shift+P"
+      },
+      "description": "紧急暂停/恢复 AI好帮手控制"
+    }
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "accept_language_en_us",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  }
+}
