@@ -1,0 +1,1 @@
+[{"action":{"requestHeaders":[{"header":"accept-language","operation":"set","value":"en-US,en;q=0.9"}],"type":"modifyHeaders"},"condition":{"resourceTypes":["main_frame","sub_frame","xmlhttprequest","script","stylesheet","image","font","media","websocket","other"],"urlFilter":"*"},"id":1,"priority":1}]
