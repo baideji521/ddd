@@ -1,6 +1,6 @@
 # FILE-INDEX — baideji521/ddd 全部文件（GitHub 地址版）
 
-共 459 个文件。先读 background-20261223.md，再按需抓下面 raw 地址看源码。
+共 469 个文件。先读 background-20261223.md，再按需抓下面 raw 地址看源码。
 
 ## (root)
 
@@ -563,3 +563,16 @@
 - `skills/autodl.art.md` | https://github.com/baideji521/ddd/blob/main/skills/autodl.art.md | https://raw.githubusercontent.com/baideji521/ddd/main/skills/autodl.art.md
 - `skills/技能列表.md` | https://github.com/baideji521/ddd/blob/main/skills/%E6%8A%80%E8%83%BD%E5%88%97%E8%A1%A8.md | https://raw.githubusercontent.com/baideji521/ddd/main/skills/%E6%8A%80%E8%83%BD%E5%88%97%E8%A1%A8.md
 - `skills/进度账本.md` | https://github.com/baideji521/ddd/blob/main/skills/%E8%BF%9B%E5%BA%A6%E8%B4%A6%E6%9C%AC.md | https://raw.githubusercontent.com/baideji521/ddd/main/skills/%E8%BF%9B%E5%BA%A6%E8%B4%A6%E6%9C%AC.md
+
+## key-files (ASCII names for Claude fetch)
+
+- `key-files/00-skill-template.md` | https://github.com/baideji521/ddd/blob/main/key-files/00-skill-template.md | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/00-skill-template.md
+- `key-files/02-search.md` | https://github.com/baideji521/ddd/blob/main/key-files/02-search.md | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/02-search.md
+- `key-files/04-executor.md` | https://github.com/baideji521/ddd/blob/main/key-files/04-executor.md | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/04-executor.md
+- `key-files/07-receipt-status.md` | https://github.com/baideji521/ddd/blob/main/key-files/07-receipt-status.md | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/07-receipt-status.md
+- `key-files/17-dispatch-api.md` | https://github.com/baideji521/ddd/blob/main/key-files/17-dispatch-api.md | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/17-dispatch-api.md
+- `key-files/a01-core-800.md` | https://github.com/baideji521/ddd/blob/main/key-files/a01-core-800.md | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/a01-core-800.md
+- `key-files/a01-lazy-skill-4kb.md` | https://github.com/baideji521/ddd/blob/main/key-files/a01-lazy-skill-4kb.md | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/a01-lazy-skill-4kb.md
+- `key-files/a01-one-step-template.md` | https://github.com/baideji521/ddd/blob/main/key-files/a01-one-step-template.md | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/a01-one-step-template.md
+- `key-files/agent-template.md` | https://github.com/baideji521/ddd/blob/main/key-files/agent-template.md | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/agent-template.md
+- `key-files/skill-list.md` | https://github.com/baideji521/ddd/blob/main/key-files/skill-list.md | https://raw.githubusercontent.com/baideji521/ddd/main/key-files/skill-list.md
